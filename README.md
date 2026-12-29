@@ -12,14 +12,14 @@ An independent, unofficial fan mod that unlocks all four NVIDIA GameWorks PhysX 
 
 - **OS:** 64-bit Windows 10 or Windows 11
 - **GPU:** AMD Radeon RDNA GPU with up-to-date AMD Adrenalin drivers
-- **PhysX Runtime:** Free official **NVIDIA PhysX System Software `9.23.1019`** (required because the game's bundled 2015 PhysX files had GPU smoke shader code stripped out)
+- **PhysX Runtime:** - Official **[NVIDIA PhysX System Software 9.23.1019](https://www.nvidia.com/en-us/drivers/physx/physx-9-23-1019-driver/)** (free from NVIDIA — needed because the game's bundled 2015 files had GPU smoke shader code stripped out).
 - **Game:** A legitimate copy of *Batman: Arkham Knight* (Steam, Epic Games Store, or GOG)
 
 ---
 
 ## Quick Install
 
-1. Install the official **NVIDIA PhysX System Software `9.23.1019`**.
+1. Download and install official **[NVIDIA PhysX System Software 9.23.1019](https://www.nvidia.com/en-us/drivers/physx/physx-9-23-1019-driver/)**.
 2. Download and extract the latest Release `.zip` (keep all extracted files together in one folder).
 3. Double-click **`Check-My-PC.bat`** and wait for **`0 FAIL`**.
 4. Close *Batman: Arkham Knight* and double-click **`Install.bat`** (automatically backs up your original config files and never overwrites an existing third-party `dinput8.dll`).
