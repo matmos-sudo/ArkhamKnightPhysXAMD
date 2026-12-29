@@ -77,7 +77,7 @@ Warm thanks to:
 - **Vyacheslav Patkov** — HDE64 (Hacker Disassembler Engine 64)
 
 See [CREDITS.md](CREDITS.md) and [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md) for full attributions.
-
+For developers and AI-assisted modding/debugging, see [TECHNICAL.md](TECHNICAL.md) for the complete architecture, ABI offsets, hooks, and root-cause breakdown.
 Licensed under the **MIT License** — see [LICENSE](LICENSE).
 
 **Forks, improvements, ports, and hardware test reports are very welcome!**
