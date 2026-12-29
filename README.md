@@ -29,8 +29,7 @@ Tested at **3840 × 2160 (4K)**, Fullscreen, High settings (16x AF, AA On, V-Syn
 ## Install
 
 First, download and install official **[NVIDIA PhysX System Software 9.23.1019](https://www.nvidia.com/en-us/drivers/physx/physx-9-23-1019-driver/)**.
-
-Then choose **either** Manual Install (no scripts) or the optional 1-click installer:
+> **Note:** It is recommended to verify the integrity of game files before installing this mod.
 
 ### Option A: Manual Install (No scripts required)
 1. Download **[Ultimate ASI Loader (x64)](https://github.com/ThirteenAG/Ultimate-ASI-Loader/releases)** (`Ultimate-ASI-Loader_x64.zip`) and copy its `dinput8.dll` into your game's `Binaries\Win64\` folder. *(Skip this step if you already have a `dinput8.dll` ASI loader installed for other mods.)*
