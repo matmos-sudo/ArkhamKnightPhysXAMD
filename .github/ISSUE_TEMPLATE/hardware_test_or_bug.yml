@@ -1,0 +1,80 @@
+name: Hardware Test or Bug Report
+description: Submit a hardware compatibility test result or report a bug, crash, or freeze.
+title: "[Report]: "
+labels: ["community-report"]
+body:
+  - type: dropdown
+    id: report_type
+    attributes:
+      label: Report Type
+      options:
+        - Hardware Compatibility Pass
+        - Bug, Crash, or Freeze
+        - Other
+    validations:
+      required: true
+
+  - type: input
+    id: gpu_model
+    attributes:
+      label: GPU Model
+      placeholder: e.g., AMD Radeon RX 7800 XT / RX 6800 / RX 9070 XT
+    validations:
+      required: true
+
+  - type: input
+    id: driver_version
+    attributes:
+      label: AMD Adrenalin Driver Version
+      placeholder: e.g., 25.3.1
+    validations:
+      required: true
+
+  - type: dropdown
+    id: storefront
+    attributes:
+      label: Storefront
+      options:
+        - Steam
+        - Epic Games Store
+        - GOG
+        - Other
+    validations:
+      required: true
+
+  - type: dropdown
+    id: windows_version
+    attributes:
+      label: Windows Version
+      options:
+        - Windows 11
+        - Windows 10
+    validations:
+      required: true
+
+  - type: dropdown
+    id: profile_used
+    attributes:
+      label: Profile Used
+      options:
+        - default
+        - safe
+        - diagnostic
+    validations:
+      required: true
+
+  - type: textarea
+    id: session_summary
+    attributes:
+      label: Session Summary (Benchmark + Playtime)
+      description: Describe what you tested (e.g., in-game benchmark, Batmobile free-roam, story mission) and how long you played.
+      placeholder: e.g., Completed 1 full benchmark + 30 min free-roam with all 4 GameWorks options ON. No freezes or crashes.
+    validations:
+      required: true
+
+  - type: textarea
+    id: bug_report_output
+    attributes:
+      label: Collect-Bug-Report.bat Output
+      description: Run Collect-Bug-Report.bat and paste the contents of bug_report.txt here (your username is automatically redacted as <USER>).
+      render: text
