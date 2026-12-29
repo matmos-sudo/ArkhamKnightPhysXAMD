@@ -2,8 +2,8 @@
 
 An independent, unofficial fan mod that unlocks all four NVIDIA GameWorks PhysX effects (**Interactive Smoke/Fog**, **Interactive Paper/Debris**, **Enhanced Rain**, and **Enhanced Light Shafts**) on **AMD Radeon GPUs** and fixes the mid-game Paper/Debris freeze.
 
-> **v0.9.0-beta Status:** Tested and verified on **AMD Radeon RX 9070 XT (RDNA 4) + Ryzen 7 5700X3D, Windows 11** (full in-game benchmark + 5-minute Batmobile destruction free-roam with all 4 GameWorks options ON).
-> **Community Testing Needed:** We need test reports on **RX 5000 / 6000 / 7000 / 9000 (RDNA 1–4)** across **Steam, Epic Games Store, and GOG**, as well as longer 30–60 minute story playthroughs, before calling this `v1.0.0`.
+> **v0.9.0-beta Status:** Tested and verified on **AMD Radeon RX 9070 XT (RDNA 4) + Ryzen 7 5700X3D, Windows 11**  (all 4 GameWorks options ON).
+> **Community Testing Needed:** We need test reports on **RX 5000 / 6000 / 7000 / 9000 (RDNA 1–4)** across **Steam, Epic Games Store, and GOG**
 
 *This is an independent, unofficial fan mod — not affiliated with or endorsed by Warner Bros., Rocksteady, DC, NVIDIA, or AMD.*
 
