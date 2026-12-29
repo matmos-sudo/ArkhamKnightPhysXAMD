@@ -6,7 +6,6 @@ An independent, unofficial fan mod that unlocks all four NVIDIA GameWorks PhysX 
 > **Community Testing Needed:** We need test reports on **RX 5000 / 6000 / 7000 / 9000 (RDNA 1–4)** across **Steam, Epic Games Store, and GOG**
 
 *This is an independent, unofficial fan mod — not affiliated with or endorsed by Warner Bros., Rocksteady, DC, NVIDIA, or AMD.*
-*AI Assistance: Gemini, DeepSeek* 
 ---
 
 ## Requirements
@@ -60,6 +59,8 @@ An independent, unofficial fan mod that unlocks all four NVIDIA GameWorks PhysX 
 ---
 
 ## Credits, License & Contributing
+
+**AI Assistance: Gemini, DeepSeek** 
 
 Warm thanks to:
 - **Andrzej Janik (`vosen`) & ZLUDA contributors** — ZLUDA (`v7-preview.28`)
