@@ -15,6 +15,17 @@ An independent, unofficial fan mod that unlocks all four NVIDIA GameWorks PhysX 
 - Official **[NVIDIA PhysX System Software 9.23.1019](https://www.nvidia.com/en-us/drivers/physx/physx-9-23-1019-driver/)** (free from NVIDIA — needed because the game's bundled 2015 files had GPU smoke shader code stripped out).
 - A legitimate copy of *Batman: Arkham Knight* (Steam, Epic Games Store, or GOG).
 
+## Performance (In-Game Benchmark)
+
+Tested at **3840 × 2160 (4K)**, Fullscreen, High settings (16x AF, AA On, V-Sync Off) on **AMD Radeon RX 9070 XT + Ryzen 7 5700X3D (Windows 11)**:
+
+| Setting | Min FPS | Avg FPS | Max FPS |
+| :--- | ---: | ---: | ---: |
+| **Default (No Mod)** — Rain & Light Shafts On, Smoke/Fog & Paper Debris Off | 97.56 | 192.40 | 285.28 |
+| **With Mod (All 4 GameWorks On)** — Smoke/Fog, Paper Debris, Rain & Light Shafts On | 22.00 | 97.62 | 202.74 |
+
+> **Note:** Interactive Smoke/Fog and Paper Debris are heavy GPU physics effects and carry a noticeable performance cost (~50% lower average FPS in this 4K test). These numbers are from the **built-in benchmark**, which packs a lot of simultaneous PhysX smoke and debris into a short stress scene — **real gameplay performance will differ** depending on your GPU, CPU, resolution, and how much smoke/debris is on screen at once.
+
 ## Install
 
 First, download and install official **[NVIDIA PhysX System Software 9.23.1019](https://www.nvidia.com/en-us/drivers/physx/physx-9-23-1019-driver/)**.
