@@ -10,43 +10,40 @@ An independent, unofficial fan mod that unlocks all four NVIDIA GameWorks PhysX 
 
 ## Requirements
 
-- **OS:** 64-bit Windows 10 or Windows 11
-- **GPU:** AMD Radeon RDNA GPU with up-to-date AMD Adrenalin drivers
-- **PhysX Runtime:** - Official **[NVIDIA PhysX System Software 9.23.1019](https://www.nvidia.com/en-us/drivers/physx/physx-9-23-1019-driver/)** (free from NVIDIA — needed because the game's bundled 2015 files had GPU smoke shader code stripped out).
-- **Game:** A legitimate copy of *Batman: Arkham Knight* (Steam, Epic Games Store, or GOG)
+- 64-bit Windows 10 or 11.
+- AMD Radeon RDNA GPU (RX 5000 / 6000 / 7000 / 9000 series) with up-to-date Adrenalin drivers.
+- Official **[NVIDIA PhysX System Software 9.23.1019](https://www.nvidia.com/en-us/drivers/physx/physx-9-23-1019-driver/)** (free from NVIDIA — needed because the game's bundled 2015 files had GPU smoke shader code stripped out).
+- A legitimate copy of *Batman: Arkham Knight* (Steam, Epic Games Store, or GOG).
 
----
+## Install
 
-## Quick Install
+First, download and install official **[NVIDIA PhysX System Software 9.23.1019](https://www.nvidia.com/en-us/drivers/physx/physx-9-23-1019-driver/)**.
 
-1. Download and install official **[NVIDIA PhysX System Software 9.23.1019](https://www.nvidia.com/en-us/drivers/physx/physx-9-23-1019-driver/)**.
-2. Download and extract the latest Release `.zip` (keep all extracted files together in one folder).
-3. Double-click **`Check-My-PC.bat`** and wait for **`0 FAIL`**.
-4. Close *Batman: Arkham Knight* and double-click **`Install.bat`** (automatically backs up your original config files and never overwrites an existing third-party `dinput8.dll`).
-5. Launch the game and verify all 4 GameWorks settings are **ON** in the graphics menu.
+Then choose **either** Manual Install (no scripts) or the optional 1-click installer:
 
-**First-Launch Note:** **First launch pauses for about 15–30 seconds while GPU shaders compile and cache — please wait and don't force-close the game. Subsequent launches start normally.**
+### Option A: Manual Install (No scripts required)
+1. Download **[Ultimate ASI Loader (x64)](https://github.com/ThirteenAG/Ultimate-ASI-Loader/releases)** (`Ultimate-ASI-Loader_x64.zip`) and copy its `dinput8.dll` into your game's `Binaries\Win64\` folder. *(Skip this step if you already have a `dinput8.dll` ASI loader installed for other mods.)*
+2. Download and extract the latest release ZIP from this page.
+3. Copy these files into `<Batman Arkham Knight>\Binaries\Win64\`:
+   - `zluda\nvcuda.dll` *(or download `v7-preview.28` directly from [vosen/ZLUDA Releases](https://github.com/vosen/ZLUDA/releases))*
+   - `nvapi64.dll`
+   - Create a `plugins\` folder inside `Binaries\Win64\` and copy `ArkhamKnightPhysXUnlock.asi` and `profiles\default.ini` (rename `default.ini` to `ArkhamKnightPhysXUnlock.ini`) into `Binaries\Win64\plugins\`.
+4. Launch the game and turn all 4 NVIDIA GameWorks options **ON** in **Options → Graphics** *(if Interactive Smoke/Fog or Paper Debris stay off, open `BMGame\Config\BmEngine.ini` and set `PhysXLevel=7` and `bDisablePhysXHardwareSupport=False`)*.
 
----
+### Option B: Automatic Installer (Optional)
+1. Download and extract the latest release ZIP (keep all files together in one folder).
+2. Double-click **`Check-My-PC.bat`** and wait for **0 FAIL**. *(You can safely ignore any `WARN` about Batman: Arkham Origins if you don't play Arkham Origins.)*
+3. Close the game and double-click **`Install.bat`** (backs up your config files automatically and never overwrites an existing `dinput8.dll`).
 
-## Uninstall
-
-1. Close *Batman: Arkham Knight*.
-2. Double-click **`Uninstall.bat`** to restore your original settings and files.
-
----
+> **First-Launch Note:** On the very first launch, the game may pause for **15–30 seconds** while GPU shaders compile and cache. Please wait and **do not force-close** — later launches start normally.
 
 ## Troubleshooting
 
-- **First-launch ~20 s pause:** Normal one-time GPU shader compilation and caching. Subsequent launches are fast.
-- **Windows SmartScreen warning:** Unsigned community mods can trigger SmartScreen. Click **More info → Run anyway**, verify against `SHA256SUMS.txt`, or compile from source yourself using `build.bat`.
-- **Freeze or crash on another GPU / long session:** Try the fallback profile by running:
-  ```powershell
-  powershell -ExecutionPolicy Bypass -File .\scripts\Install.ps1 -Profile safe
-  ```
-- **Also playing *Batman: Arkham Origins* on CPU PhysX:** Run `Install.ps1 -GuardOrigins` as Administrator so PhysX `9.23.1019` does not swap *Origins*' local PhysX DLLs.
-- **Bug or hardware test report:** Double-click **`Collect-Bug-Report.bat`** and attach the generated redacted `bug_report.txt` to a GitHub Issue.
-
+- **Warning about *Batman: Arkham Origins*:** Safe to ignore if you don't play *Arkham Origins*. It is only a heads-up for people who have both games installed on the same PC, because PhysX `9.23.1019` updates a shared registry entry that Origins also reads.
+- **First launch pauses for ~20 seconds:** Normal one-time shader compilation.
+- **Windows SmartScreen warning:** Unsigned community mods often trigger SmartScreen. Click **More info → Run anyway**, verify `SHA256SUMS.txt`, or compile `ArkhamKnightPhysXUnlock.asi` and `nvapi64.dll` yourself with `build.bat` (or compare against the public GitHub Actions build).
+- **Crash or freeze during long sessions on another GPU:** Try the fallback profile (`profiles\safe-deferred-free.ini`, renamed to `ArkhamKnightPhysXUnlock.ini` inside `Binaries\Win64\plugins\`).
+- **Reporting a bug or hardware test:** Open an issue with your GPU model, AMD Adrenalin driver version, storefront, and `Binaries\Win64\ArkhamKnightPhysXUnlock.log` (the plugin automatically redacts your Windows username as `<USER>`).
 ---
 
 ## How It Works
